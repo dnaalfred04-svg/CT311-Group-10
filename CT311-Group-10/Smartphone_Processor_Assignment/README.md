@@ -6,15 +6,14 @@
 ## Group members
 
 1. Selemani Kibi Msaka       T24-03-24715
-2. Elizabeth Alex Nzije      T24-03-16767
-3. Jabiri Mohamedi           T24-03-16071
-4. Martha Marco Laurent      T24-03-23896 
-5. Halima Gaudin Mavura      T24-03-24516
-6. Denis Alfredy Mtatiro     T24-03-18972
-7. George Elly Mwakatobe     T24-03-15085
-8. Yassin Ally Jabir         T23-03-14605
-9. Boniface Michael Haule    T22-03-07684
-10. Imani N Masudi           T23-03-11298
+2. Jabiri Mohamedi           T24-03-16071
+3. Martha Marco Laurent      T24-03-23896 
+4. Halima Gaudin Mavura      T24-03-24516
+5. Denis Alfredy Mtatiro     T24-03-18972
+6. George Elly Mwakatobe     T24-03-15085
+7. Yassin Ally Jabir         T23-03-14605
+8. Boniface Michael Haule    T22-03-07684
+9. Imani N Masudi           T23-03-11298
 
 ## Description
 
